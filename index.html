@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MB Decorating — plastering and decorating</title>
+  <meta name="description" content="MB Decorating. Mark Butler. Plastering, painting and decorating for homes and commercial buildings, including period properties. Call 07824 683058.">
+  <meta name="theme-color" content="#f3efe6">
+  <link rel="icon" href="logo.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,460;9..144,600&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f3efe6;
+      --ink: #243026;
+      --olive: #3d4a34;
+      --muted: #5c6556;
+      --line: #d7d0c2;
+      --card: #faf7f1;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Outfit, sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.55;
+    }
+    a { color: inherit; }
+    header, main, footer { width: min(980px, calc(100% - 2rem)); margin-inline: auto; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.1rem 0;
+    }
+    .word { font-family: Fraunces, serif; letter-spacing: 0.04em; font-size: 1.05rem; }
+    .call {
+      background: var(--olive);
+      color: #f6f3ea;
+      text-decoration: none;
+      padding: 0.7rem 1rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+    }
+    .hero { padding: 1.2rem 0 3rem; display: grid; gap: 1.6rem; }
+    @media (min-width: 800px) {
+      .hero { grid-template-columns: 1.05fr 0.95fr; align-items: center; gap: 3rem; }
+    }
+    .logo {
+      width: min(440px, 100%);
+      height: auto;
+      display: block;
+      margin-inline: auto;
+      filter: drop-shadow(0 10px 24px rgba(36, 48, 38, 0.08));
+    }
+    h1, h2 { font-family: Fraunces, serif; font-weight: 460; letter-spacing: -0.02em; line-height: 1.12; }
+    h1 { font-size: clamp(2.4rem, 5vw, 4.2rem); margin: 0 0 0.8rem; }
+    h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin: 0 0 0.6rem; }
+    .lede { font-size: 1.15rem; color: var(--muted); margin: 0 0 1.4rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .ghost {
+      border: 1px solid var(--olive);
+      color: var(--olive);
+      text-decoration: none;
+      padding: 0.7rem 1rem;
+      border-radius: 999px;
+    }
+    section { padding: 0 0 3.2rem; }
+    .grid { display: grid; gap: 0.8rem; }
+    @media (min-width: 700px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+    article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 1.15rem 1.15rem 1.25rem;
+    }
+    article h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+    article p, .note p { margin: 0; color: var(--muted); }
+    .note {
+      border-top: 1px solid var(--line);
+      padding-top: 1.4rem;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.2rem 0 2rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="word">MB Decorating</div>
+    <a class="call" href="tel:+447824683058">07824 683058</a>
+  </header>
+  <main>
+    <section class="hero">
+      <img class="logo" src="logo.png" alt="MB Decorating. Residential and commercial decorating. Period property specialist.">
+      <div>
+        <h1>Plastering and decorating, done with care.</h1>
+        <p class="lede">Mark Butler. Homes and commercial buildings. Period properties, where the old work has to be respected, and newer rooms that just need to be finished properly.</p>
+        <div class="actions">
+          <a class="call" href="tel:+447824683058">Call Mark</a>
+          <a class="ghost" href="sms:+447824683058">Send a text</a>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>The work</h2>
+      <div class="grid">
+        <article>
+          <h3>Plastering</h3>
+          <p>Skim, patch and make good. Walls and ceilings that are ready to paint, not just covered over.</p>
+        </article>
+        <article>
+          <h3>Decorating</h3>
+          <p>Preparation first, then paint. Woodwork, walls and the fiddly bits people usually rush.</p>
+        </article>
+        <article>
+          <h3>Period properties</h3>
+          <p>Older houses need a lighter hand. Mark treats them as they are, not as a blank new build.</p>
+        </article>
+      </div>
+    </section>
+    <section class="note">
+      <h2>How a job starts</h2>
+      <p>Ring or text. Tell him the rooms, and whether it is a house or a commercial building. He will look at the work and tell you the price before anything is started. You speak to Mark. There is no office in between.</p>
+    </section>
+  </main>
+  <footer>
+    <div>MB Decorating · Mark Butler</div>
+    <a href="tel:+447824683058">07824 683058</a>
+  </footer>
+</body>
+</html>
